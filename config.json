@@ -1,0 +1,926 @@
+{
+    "_README":  {
+                    "purpose":  "This file is the single source of truth. Every page, card, label and detail on the site is rendered from this JSON: edit here, never in the HTML.",
+                    "checklist_before_launch":  [
+                                                    "1. registration.googleForm.url: paste your Google Form share link (one shared form for all events).",
+                                                    "2. registration.googleForm.eventPrefillEntry: optional: the entry.XXXXX id of the \u0027Event\u0027 question so the form pre-selects the event (Form → ⋮ → Get pre-filled link).",
+                                                    "3. site.displayDate / site.dateISO / site.venue: replace TBA placeholders (dateISO powers the countdown).",
+                                                    "4. contact.people, contact.email, contact.instagram and every events[].coordinators entry: replace placeholder names/phones.",
+                                                    "5. events[].fee / events[].time / events[].venue / events[].status: adjust per event (\u0027open\u0027 | \u0027closed\u0027 | \u0027coming-soon\u0027).",
+                                                    "6. stats prize pool / participants: set real numbers."
+                                                ]
+                },
+    "site":  {
+                 "name":  "TECHNOBLAZE",
+                 "edition":  "\u002727",
+                 "shortName":  "TB27",
+                 "tagline":  "Forge. Build. Blaze.",
+                 "subtitle":  "The National Level Technical Symposium of the Society of Civil Engineering, where eleven arenas bring structures, soil, and steel together with precision, creativity, and fire.",
+                 "organizer":  "Society of Civil Engineering",
+                 "department":  "Department of Civil Engineering",
+                 "displayDate":  "4 \u0026 5 February 2027",
+                 "dateISO":  "2027-02-04T09:00:00+05:30",
+                 "venue":  "Department of Civil Engineering · GCE Salem",
+                 "venueNote":  "Exact rooms announced on event day",
+                 "metaDescription":  "TechnoBlaze \u002727: the National Level Technical Symposium of the Department of Civil Engineering, Government College of Engineering, Salem. One-time event pass for all 11 events."
+             },
+    "nav":  [
+                {
+                    "label":  "Home",
+                    "href":  "#home"
+                },
+                {
+                    "label":  "About",
+                    "href":  "#about"
+                },
+                {
+                    "label":  "Events",
+                    "href":  "#events"
+                },
+                {
+                    "label":  "Rules",
+                    "href":  "#rules"
+                },
+                {
+                    "label":  "Contact",
+                    "href":  "#contact"
+                }
+            ],
+    "hero":  {
+                 "badge":  "Government College of Engineering, Salem – 11",
+                 "statusLabel":  "Registrations Open",
+                 "ctaPrimary":  "Register Now",
+                 "ctaSecondary":  "Explore Events",
+                 "ruleBookLabel":  "Rule Book",
+                 "ruleBookUrl":  "https://drive.google.com/file/d/1nNoltqAtEacpl19eSaK4wZTatzddE3di/view?usp=sharing",
+                 "whatsappLabel":  "Join WhatsApp Group",
+                 "whatsappUrl":  "https://drive.google.com/file/d/1nNoltqAtEacpl19eSaK4wZTatzddE3di/view?usp=sharing",
+                 "scrollHint":  "Scroll to explore"
+             },
+    "stats":  [
+                  {
+                      "value":  11,
+                      "suffix":  "",
+                      "label":  "Events"
+                  },
+                  {
+                      "value":  2,
+                      "suffix":  "",
+                      "label":  "Tracks"
+                  },
+                  {
+                      "value":  60,
+                      "prefix":  "₹",
+                      "suffix":  "K+",
+                      "label":  "Prize Pool"
+                  }
+              ],
+    "about":  {
+                  "eyebrow":  "About",
+                  "title":  "About TechnoBlaze",
+                  "paragraphs":  [
+                                     "TechnoBlaze\u002727 is a National Level Technical Symposium organized by the Department of Civil Engineering, Government College of Engineering, Salem – 11 (An Autonomous Institution, Affiliated to Anna University, Chennai, Accredited by NAAC With \"A+\" Grade).",
+                                     "The symposium brings together enthusiastic and innovative minds from across the country to compete, collaborate, and celebrate excellence in engineering.",
+                                     "It features a diverse range of technical and non-technical events designed to enhance technical knowledge, problem-solving abilities, and creativity. TechnoBlaze\u002727 aims to bridge the gap between theoretical concepts and real-world applications while fostering innovation, teamwork, and professional interaction among budding engineers.",
+                                     "With a strong focus on modern engineering challenges and emerging trends in civil engineering, TechnoBlaze\u002727 promises an enriching and memorable experience for all participants."
+                                 ],
+                  "notes":  [
+                                "Spot registration will be available during the event.",
+                                "Food will be provided for all the TechnoBlaze2K27 participants."
+                            ],
+                  "highlights":  [
+                                     {
+                                         "icon":  "helmet",
+                                         "title":  "Built by Engineers",
+                                         "text":  "Every challenge is drafted around real civil-engineering skills: drawing, surveying, analysis and design."
+                                     },
+                                     {
+                                         "icon":  "users",
+                                         "title":  "Open to All",
+                                         "text":  "Any department, any college. UG \u0026 PG students welcome, solo or in squads."
+                                     },
+                                     {
+                                         "icon":  "trophy",
+                                         "title":  "₹60K+ Prize Pool",
+                                         "text":  "Cash prizes, trophies and certificates for winners and runners-up across all eleven events."
+                                     },
+                                     {
+                                         "icon":  "shield",
+                                         "title":  "One-Time Event Pass",
+                                         "text":  "A single registration unlocks entry to participate across all eleven events."
+                                     }
+                                 ]
+              },
+    "eventsSection":  {
+                          "eyebrow":  "Events Hub",
+                          "title":  "Eleven Arenas. One Blaze.",
+                          "subtitle":  "Filter by track or search by name. A single Event Pass unlocks participation across every arena.",
+                          "searchPlaceholder":  "Search events…",
+                          "emptyTitle":  "No events match",
+                          "emptyText":  "Try a different keyword or switch the track filter.",
+                          "filters":  [
+                                          {
+                                              "id":  "all",
+                                              "label":  "All Events"
+                                          },
+                                          {
+                                              "id":  "technical",
+                                              "label":  "Technical"
+                                          },
+                                          {
+                                              "id":  "non-technical",
+                                              "label":  "Non-Technical"
+                                          }
+                                      ]
+                      },
+    "categories":  {
+                       "technical":  {
+                                         "label":  "Technical"
+                                     },
+                       "non-technical":  {
+                                             "label":  "Non-Technical"
+                                         }
+                   },
+    "events":  [
+                   {
+                       "id":  "emerging-engineer",
+                       "name":  "Emerging Engineer",
+                       "category":  "technical",
+                       "icon":  "helmet",
+                       "tagline":  "Aptitude, group discussion, and a walk-in interview.",
+                       "status":  "open",
+                       "teamSize":  {
+                                        "min":  1,
+                                        "max":  1,
+                                        "label":  "Individual"
+                                    },
+                       "fee":  0,
+                       "duration":  "3 rounds",
+                       "time":  "Offline",
+                       "venue":  "L3",
+                       "description":  "An offline three-round technical challenge testing aptitude, technical fundamentals, communication, and interview readiness.",
+                       "details":  [
+                                       "Participants progress from a timed MCQ test through an on-spot group discussion to a formal walk-in interview.",
+                                       "Venue: L3. Please carry your own resume and dress in formal attire for Round 3."
+                                   ],
+                       "format":  [
+                                      {
+                                          "title":  "Round 1 · Aptitude \u0026 Technical",
+                                          "text":  "30 MCQs through Google Forms. All questions are compulsory, each carries one mark. Timing: 25 minutes."
+                                      },
+                                      {
+                                          "title":  "Round 2 · Group Discussion",
+                                          "text":  "On-spot preparation on general topics. Discussion time: 10 minutes."
+                                      },
+                                      {
+                                          "title":  "Round 3 · Walk-in Interview",
+                                          "text":  "Bring your own resume. Participants must be in formal attire."
+                                      }
+                                  ],
+                       "rules":  [
+                                     "Round 1 consists of 30 compulsory MCQs via Google Forms (1 mark each, 25 minutes).",
+                                     "Round 2 is an on-spot group discussion on general topics lasting 10 minutes.",
+                                     "Round 3 is a walk-in interview: participants must carry their own resume.",
+                                     "Formal attire is mandatory for Round 3.",
+                                     "Any form of malpractice leads to disqualification.",
+                                     "The decision of the judges is final."
+                                 ],
+                       "coordinators":  [
+                                            {
+                                                "name":  "Vignesh K M",
+                                                "phone":  "+91 88071 26862"
+                                            },
+                                            {
+                                                "name":  "Manimozhi G",
+                                                "phone":  "+91 75023 51284"
+                                            },
+                                            {
+                                                "name":  "Ricky Immanuel Raja S",
+                                                "phone":  "+91 78459 37539"
+                                            },
+                                            {
+                                                "name":  "Mouli A",
+                                                "phone":  "+91 63695 22710"
+                                            }
+                                        ]
+                   },
+                   {
+                       "id":  "paper-presentation",
+                       "name":  "Paper Presentation",
+                       "category":  "technical",
+                       "icon":  "paper",
+                       "tagline":  "Present innovations and research in Civil Engineering.",
+                       "status":  "open",
+                       "teamSize":  {
+                                        "min":  1,
+                                        "max":  3,
+                                        "label":  "1-3 Members"
+                                    },
+                       "fee":  0,
+                       "duration":  "Max 7 min present",
+                       "time":  "Offline",
+                       "venue":  "Seminar Hall",
+                       "description":  "Present your PowerPoint presentation on any Civil Engineering topic: new technologies, structures of architectural or environmental importance, or innovations addressing existing flaws.",
+                       "details":  [
+                                       "An abstract must be prepared on the chosen topic. Submit your papers to technoblaze2k27@gmail.com prior to the submission deadline.",
+                                       "Team size can be 1, 2, or 3 members. Pictures, reference videos, and animations related to your topic are encouraged."
+                                   ],
+                       "rules":  [
+                                     "Topics can be anything related to Civil Engineering (new technologies, architectural/environmental structures, or innovations improving existing methods).",
+                                     "An abstract must be prepared on the chosen topic.",
+                                     "Font size: Heading 14-16 pt, Content 12 pt.",
+                                     "Accepted fonts: Times New Roman, Arial, or Calibri.",
+                                     "Presentation must contain at least 12 slides. Pictures, reference videos, and animations are encouraged.",
+                                     "Maximum presentation duration: 7 minutes.",
+                                     "Individual or team of up to 3 members (1, 2, or 3).",
+                                     "Submit your papers to technoblaze2k27@gmail.com prior to the deadline."
+                                 ],
+                       "coordinators":  [
+                                            {
+                                                "name":  "Vijayasarathi S",
+                                                "phone":  "+91 80564 87495"
+                                            },
+                                            {
+                                                "name":  "Varshaa R R",
+                                                "phone":  "+91 63697 53678"
+                                            },
+                                            {
+                                                "name":  "Rithika R",
+                                                "phone":  "+91 79047 43660"
+                                            },
+                                            {
+                                                "name":  "Santhosh Kumar R",
+                                                "phone":  "+91 99445 76144"
+                                            }
+                                        ]
+                   },
+                   {
+                       "id":  "poster-making",
+                       "name":  "Poster Making",
+                       "category":  "technical",
+                       "icon":  "poster",
+                       "tagline":  "Communicate Civil Engineering ideas visually.",
+                       "status":  "open",
+                       "teamSize":  {
+                                        "min":  1,
+                                        "max":  1,
+                                        "label":  "Individual"
+                                    },
+                       "fee":  0,
+                       "duration":  "Presentation",
+                       "time":  "Offline",
+                       "venue":  "Civil Lecture Hall (L5)",
+                       "description":  "An individual poster presentation challenge focused on clarity, originality, and strong visual communication in Civil Engineering.",
+                       "details":  [
+                                       "Suggested topics: Smart Infrastructure, Sustainable Construction, Advanced Construction Materials, Modern Engineering Technologies, and Innovative Research Concepts.",
+                                       "Submit a clear and concise abstract before the event (Times New Roman, Arial, or Calibri; Heading 14-16 pt Bold, Content 12 pt)."
+                                   ],
+                       "format":  [
+                                      {
+                                          "title":  "Poster Format",
+                                          "text":  "Create using Canva or PowerPoint. Keep a balanced mix of text, images, and infographics so it is self-explanatory without excessive text."
+                                      },
+                                      {
+                                          "title":  "Presentation",
+                                          "text":  "Present your poster within the given time limit with a clear, structured explanation. Creativity and innovative presentation styles are appreciated."
+                                      },
+                                      {
+                                          "title":  "Evaluation Criteria",
+                                          "text":  "Content clarity and originality, visual appeal and layout, presentation skills, and relevance and impact of the topic."
+                                      }
+                                  ],
+                       "rules":  [
+                                     "Open to individual participants only (no teams allowed).",
+                                     "Choose topics focusing on Smart Infrastructure, Sustainable Construction, Advanced Construction Materials, Modern Engineering Technologies, or Innovative Research Concepts.",
+                                     "Prepare and submit a clear, concise abstract before the event (Times New Roman, Arial, or Calibri; Heading 14-16 pt Bold, Content 12 pt).",
+                                     "Posters can be created using Canva or PowerPoint.",
+                                     "Layout must be visually appealing with balanced text, images, and infographics (self-explanatory without excessive text).",
+                                     "Present the poster clearly within the allotted time limit."
+                                 ],
+                       "coordinators":  [
+                                            {
+                                                "name":  "Vishweshwaran H",
+                                                "phone":  "+91 93456 34803"
+                                            },
+                                            {
+                                                "name":  "Vignesh K M",
+                                                "phone":  "+91 88071 26862"
+                                            },
+                                            {
+                                                "name":  "Manimozhi G",
+                                                "phone":  "+91 75023 51284"
+                                            },
+                                            {
+                                                "name":  "Gipscy J",
+                                                "phone":  "+91 84388 85715"
+                                            }
+                                        ]
+                   },
+                   {
+                       "id":  "surveyor",
+                       "name":  "Surveyor",
+                       "category":  "technical",
+                       "icon":  "survey",
+                       "tagline":  "MCQ elimination followed by hands-on field surveying.",
+                       "status":  "open",
+                       "teamSize":  {
+                                        "min":  1,
+                                        "max":  1,
+                                        "label":  "Individual"
+                                    },
+                       "fee":  0,
+                       "duration":  "2 rounds",
+                       "time":  "Offline",
+                       "venue":  "Survey Lab",
+                       "description":  "Test your surveying precision across an MCQ elimination round and a practical field/lab task inside the Survey Lab.",
+                       "details":  [
+                                       "Participants must bring their own necessary stationery items for the practical round.",
+                                       "Calculators are permitted in both rounds. Handle all surveying instruments with care."
+                                   ],
+                       "format":  [
+                                      {
+                                          "title":  "Round 1 · Chain of Choices",
+                                          "text":  "Offline via Google Forms. 25 compulsory MCQs (1 mark each) in 20 minutes. Elimination round. Calculator permitted; one response per participant."
+                                      },
+                                      {
+                                          "title":  "Round 2 · Surveyor in Field",
+                                          "text":  "Field/lab practical lasting 30-40 minutes. Task details and answer sheets provided on the spot. Bring your own stationery; calculator permitted."
+                                      }
+                                  ],
+                       "rules":  [
+                                     "Round 1: 25 compulsory MCQs via Google Forms (1 mark each, 20 minutes, elimination round).",
+                                     "Only one response per participant is allowed in Round 1.",
+                                     "Calculator is permitted in both Round 1 and Round 2.",
+                                     "Round 2 task details and answer sheets will be provided on the spot (30-40 minutes).",
+                                     "Participants must bring their own necessary stationery items.",
+                                     "All surveying instruments must be handled carefully."
+                                 ],
+                       "coordinators":  [
+                                            {
+                                                "name":  "Gnana Mala D",
+                                                "phone":  "+91 73058 23886"
+                                            },
+                                            {
+                                                "name":  "Kowshik Vel S",
+                                                "phone":  "+91 91591 80835"
+                                            },
+                                            {
+                                                "name":  "Harish P S",
+                                                "phone":  "+91 96008 61040"
+                                            },
+                                            {
+                                                "name":  "Mounika R",
+                                                "phone":  "+91 63818 00196"
+                                            }
+                                        ]
+                   },
+                   {
+                       "id":  "cadathon",
+                       "name":  "CADathon",
+                       "category":  "technical",
+                       "icon":  "cad",
+                       "tagline":  "Two-level challenge on Computer-Aided Design fundamentals.",
+                       "status":  "open",
+                       "teamSize":  {
+                                        "min":  1,
+                                        "max":  1,
+                                        "label":  "Individual"
+                                    },
+                       "fee":  0,
+                       "duration":  "2 levels",
+                       "time":  "Hybrid (Online + Lab)",
+                       "venue":  "CAD Lab",
+                       "description":  "CADathon is a two-level technical event based on fundamental concepts of Computer-Aided Design (CAD).",
+                       "details":  [
+                                       "Level 1 is conducted in online mode as an MCQ test. Level 2 is a practical CAD Laboratory round restricted to around 30 minutes.",
+                                       "Participants must strictly follow instructions given for each level."
+                                   ],
+                       "format":  [
+                                      {
+                                          "title":  "Level 1 · Online MCQ Test",
+                                          "text":  "Online test covering fundamental concepts of CAD. Other websites and social media are strictly prohibited."
+                                      },
+                                      {
+                                          "title":  "Level 2 · CAD Lab Round",
+                                          "text":  "Conducted inside the CAD Laboratory for around 30 minutes. No phones, internet, smartwatches, or external references."
+                                      }
+                                  ],
+                       "rules":  [
+                                     "CADathon is a two-level event based on fundamental concepts of Computer-Aided Design (CAD).",
+                                     "Level 1 is conducted in online mode; Level 2 is conducted in the CAD Laboratory.",
+                                     "Follow all instructions given for each level strictly.",
+                                     "Use of other websites and social media is not permitted during Level 1.",
+                                     "Level 2 (CAD Lab Round) is restricted to around 30 minutes.",
+                                     "Mobile phones, internet access, smartwatches, and external reference materials are strictly prohibited in Level 2."
+                                 ],
+                       "coordinators":  [
+                                            {
+                                                "name":  "Hemavardhini R",
+                                                "phone":  "+91 76958 78600"
+                                            },
+                                            {
+                                                "name":  "Harish P S",
+                                                "phone":  "+91 96008 61040"
+                                            },
+                                            {
+                                                "name":  "Nithish R",
+                                                "phone":  "+91 95009 60563"
+                                            },
+                                            {
+                                                "name":  "Nisha M",
+                                                "phone":  "+91 86674 14836"
+                                            }
+                                        ]
+                   },
+                   {
+                       "id":  "stress-and-strata",
+                       "name":  "Stress and Strata",
+                       "category":  "technical",
+                       "icon":  "strata",
+                       "tagline":  "Strength of Materials and Mechanics of Solids challenge.",
+                       "status":  "open",
+                       "teamSize":  {
+                                        "min":  1,
+                                        "max":  1,
+                                        "label":  "Individual"
+                                    },
+                       "fee":  0,
+                       "duration":  "2 rounds",
+                       "time":  "Offline",
+                       "venue":  "L4",
+                       "description":  "Focused on core concepts of Strength of Materials and Mechanics of Solids, testing how materials behave under different types of loads and stresses through analytical thinking.",
+                       "details":  [
+                                       "Two escalating rounds challenge your conceptual clarity and visual diagram recognition.",
+                                       "Venue: L4. Zero malpractices permitted."
+                                   ],
+                       "format":  [
+                                      {
+                                          "title":  "Round 1 · Multiple Choice Questions",
+                                          "text":  "30 multiple-choice questions to be completed within 25 minutes."
+                                      },
+                                      {
+                                          "title":  "Round 2 · Identify the Correct Diagram",
+                                          "text":  "Selected candidates must identify the correct diagram for each given concept or problem."
+                                      }
+                                  ],
+                       "rules":  [
+                                     "The event consists of two rounds: Round 1 (MCQs) and Round 2 (Identify the correct diagram).",
+                                     "Round 1 includes 30 multiple-choice questions.",
+                                     "Round 1 must be completed within 25 minutes.",
+                                     "Only selected candidates advance to Round 2.",
+                                     "In Round 2, participants identify the correct diagram for the given concept or problem.",
+                                     "No malpractices are permitted."
+                                 ],
+                       "coordinators":  [
+                                            {
+                                                "name":  "Sharmitha E",
+                                                "phone":  "+91 78128 89429"
+                                            },
+                                            {
+                                                "name":  "Sasikala E",
+                                                "phone":  "+91 63832 34088"
+                                            },
+                                            {
+                                                "name":  "Kanish G",
+                                                "phone":  "+91 93457 77202"
+                                            },
+                                            {
+                                                "name":  "Siva S",
+                                                "phone":  "+91 98434 79252"
+                                            }
+                                        ]
+                   },
+                   {
+                       "id":  "archibuild",
+                       "name":  "Archibuild",
+                       "category":  "non-technical",
+                       "icon":  "bridge",
+                       "tagline":  "Build creative civil structures using only paper.",
+                       "status":  "open",
+                       "teamSize":  {
+                                        "min":  2,
+                                        "max":  4,
+                                        "label":  "Team Event"
+                                    },
+                       "fee":  0,
+                       "duration":  "30 minutes",
+                       "time":  "Offline",
+                       "venue":  "L2",
+                       "description":  "Archibuild is an offline team event where participants build creative civil engineering structures using only paper within a limited time.",
+                       "details":  [
+                                       "All paper materials are provided on the spot. Designs must reflect sound civil engineering concepts.",
+                                       "Venue: L2."
+                                   ],
+                       "rules":  [
+                                     "Structures must follow civil engineering concepts.",
+                                     "Only the paper materials provided must be used.",
+                                     "Time limit: 30 minutes.",
+                                     "The event is conducted on the spot only.",
+                                     "The examiner\u0027s decision is final."
+                                 ],
+                       "coordinators":  [
+                                            {
+                                                "name":  "Harish P S",
+                                                "phone":  "+91 96008 61040"
+                                            },
+                                            {
+                                                "name":  "Akash A",
+                                                "phone":  "+91 62820 74667"
+                                            },
+                                            {
+                                                "name":  "Arockia Aniston A",
+                                                "phone":  "+91 94894 60509"
+                                            },
+                                            {
+                                                "name":  "Hemachandran P",
+                                                "phone":  "+91 80728 49570"
+                                            }
+                                        ]
+                   },
+                   {
+                       "id":  "connection",
+                       "name":  "Connection",
+                       "category":  "non-technical",
+                       "icon":  "nodes",
+                       "tagline":  "Identify songs and movies related terms from picture clues.",
+                       "status":  "open",
+                       "teamSize":  {
+                                        "min":  4,
+                                        "max":  4,
+                                        "label":  "4 Members"
+                                    },
+                       "fee":  0,
+                       "duration":  "1 round",
+                       "time":  "Offline",
+                       "venue":  "L1",
+                       "description":  "Connection is an offline team event that challenges players to identify songs and movies related terms from the given pictures.",
+                       "details":  [
+                                       "Teams must download a buzzer app on their phone before starting.",
+                                       "Venue: L1. Strictly 4 members per team."
+                                   ],
+                       "format":  [
+                                      {
+                                          "title":  "Round 1 · Buzzer Connection Round",
+                                          "text":  "One round consisting of 25 picture-connection questions."
+                                      }
+                                  ],
+                       "rules":  [
+                                     "Each team must consist of 4 members.",
+                                     "The event will be conducted in ONE round.",
+                                     "It consists of 25 questions.",
+                                     "Teams must download the buzzer app on their phone.",
+                                     "Teams should answer immediately after pressing the buzzer.",
+                                     "Only one team is allowed to answer per question.",
+                                     "If the answer is incorrect, the chance passes to the next team to press the buzzer.",
+                                     "The examiner\u0027s decision is final.",
+                                     "Participants are expected to maintain discipline throughout the event."
+                                 ],
+                       "coordinators":  [
+                                            {
+                                                "name":  "Vijayasarathi S",
+                                                "phone":  "+91 80564 87495"
+                                            },
+                                            {
+                                                "name":  "Santhosh Kumar R",
+                                                "phone":  "+91 99445 76144"
+                                            },
+                                            {
+                                                "name":  "Yoghavarshini Y",
+                                                "phone":  "+91 63813 95332"
+                                            },
+                                            {
+                                                "name":  "Poovitha S",
+                                                "phone":  "+91 63801 57327"
+                                            }
+                                        ]
+                   },
+                   {
+                       "id":  "aesthetician",
+                       "name":  "Aesthetician",
+                       "category":  "non-technical",
+                       "icon":  "palette",
+                       "tagline":  "Express Civil Engineering ideas through pen or pencil art.",
+                       "status":  "open",
+                       "teamSize":  {
+                                        "min":  1,
+                                        "max":  1,
+                                        "label":  "Individual"
+                                    },
+                       "fee":  0,
+                       "duration":  "Online Submission",
+                       "time":  "Online",
+                       "venue":  "Online",
+                       "description":  "Aesthetician is an online creative competition giving participants the opportunity to express their ideas and imagination through art.",
+                       "details":  [
+                                       "Submit your artwork via email to technoblaze2k27@gmail.com on or before 01/02/2027.",
+                                       "Include: Name, Register number, Year, College name, and Phone number."
+                                   ],
+                       "rules":  [
+                                     "Theme must be related to Civil Engineering.",
+                                     "Any type of drawing sheet can be used.",
+                                     "Use pencil or pen only.",
+                                     "Submit through email (technoblaze2k27@gmail.com) on or before 01/02/2027.",
+                                     "Include Name, Register number, Year, College name, and Phone number in your submission.",
+                                     "The examiner\u0027s decision is final."
+                                 ],
+                       "coordinators":  [
+                                            {
+                                                "name":  "Gnana Mala D",
+                                                "phone":  "+91 73058 23886"
+                                            },
+                                            {
+                                                "name":  "Mounika R",
+                                                "phone":  "+91 63818 00196"
+                                            }
+                                        ]
+                   },
+                   {
+                       "id":  "photography",
+                       "name":  "Photography Contest",
+                       "category":  "non-technical",
+                       "icon":  "camera",
+                       "tagline":  "Theme: Civil Structures. No filters, no AI.",
+                       "status":  "open",
+                       "teamSize":  {
+                                        "min":  1,
+                                        "max":  1,
+                                        "label":  "Individual"
+                                    },
+                       "fee":  0,
+                       "duration":  "Online Submission",
+                       "time":  "Online",
+                       "venue":  "Online",
+                       "description":  "An online photography contest on the theme Civil Structures. Capture authentic built-world photographs using a mobile phone or camera.",
+                       "details":  [
+                                       "Send your original photograph to technoblaze2k27@gmail.com on or before 01/02/2027.",
+                                       "Visit submitted photos on Instagram: @technoblaze27."
+                                   ],
+                       "rules":  [
+                                     "Theme: Civil Structures.",
+                                     "Photographs must be taken by the participant using a mobile phone or camera.",
+                                     "Filters must not be used.",
+                                     "Do not upload photos downloaded from AI apps (ChatGPT, Gemini, Claude, etc.).",
+                                     "Deadline: 01/02/2027.",
+                                     "Send your photograph to technoblaze2k27@gmail.com before the deadline."
+                                 ],
+                       "coordinators":  [
+                                            {
+                                                "name":  "Varshaa R R",
+                                                "phone":  "+91 63697 53678"
+                                            },
+                                            {
+                                                "name":  "Naveena N",
+                                                "phone":  "+91 93631 28084"
+                                            }
+                                        ]
+                   },
+                   {
+                       "id":  "meme-contest",
+                       "name":  "Meme Contest",
+                       "category":  "non-technical",
+                       "icon":  "meme",
+                       "tagline":  "Civil engineering life, site stories, and humour.",
+                       "status":  "open",
+                       "teamSize":  {
+                                        "min":  1,
+                                        "max":  1,
+                                        "label":  "Individual"
+                                    },
+                       "fee":  0,
+                       "duration":  "Online Submission",
+                       "time":  "Online",
+                       "venue":  "Online",
+                       "description":  "A creative meme contest exclusively for civil engineering students to express their academic life, site experiences, and student struggles with humour and originality.",
+                       "details":  [
+                                       "Submit your image-based meme to technoblaze2k27@gmail.com on or before 01/02/2027.",
+                                       "Include: Name, Register number, Year, College name, and Phone number."
+                                   ],
+                       "rules":  [
+                                     "Memes must be self-created (not copied from social media).",
+                                     "Topics must be related to Civil Engineering.",
+                                     "Only image-based memes are allowed (videos and GIFs are not allowed).",
+                                     "Vulgar or offensive content is strictly prohibited.",
+                                     "Submit through email (technoblaze2k27@gmail.com) on or before 01/02/2027.",
+                                     "Include Name, Register number, Year, College name, and Phone number in your submission.",
+                                     "The examiner\u0027s decision is final."
+                                 ],
+                       "coordinators":  [
+                                            {
+                                                "name":  "Archana K V",
+                                                "phone":  "+91 90429 34022"
+                                            },
+                                            {
+                                                "name":  "Jagadhesh K",
+                                                "phone":  "+91 93615 02606"
+                                            }
+                                        ]
+                   }
+               ],
+    "schedule":  {
+                     "eyebrow":  "Schedule",
+                     "title":  "The Day, Blueprinted",
+                     "note":  "Indicative timeline: final timings are published with your registration confirmation.",
+                     "items":  [
+                                   {
+                                       "time":  "08:30 AM",
+                                       "title":  "Registration \u0026 Verification Desk",
+                                       "text":  "Collect your kit, verify payment status and get your team IDs.",
+                                       "tag":  "Logistics"
+                                   },
+                                   {
+                                       "time":  "09:15 AM",
+                                       "title":  "Inauguration Ceremony",
+                                       "text":  "Lamp lighting, department address and the TechnoBlaze ignition moment.",
+                                       "tag":  "Ceremony"
+                                   },
+                                   {
+                                       "time":  "10:00 AM",
+                                       "title":  "Technical Track · Round Ones",
+                                       "text":  "Emerging Engineer, Paper Presentation, CADathon and Surveyor begin in parallel.",
+                                       "tag":  "Technical"
+                                   },
+                                   {
+                                       "time":  "11:00 AM",
+                                       "title":  "Non-Technical Track Opens",
+                                       "text":  "Aesthetician, Photography, Archibuild and Stress \u0026 Strata kick off.",
+                                       "tag":  "Non-Technical"
+                                   },
+                                   {
+                                       "time":  "01:00 PM",
+                                       "title":  "Lunch Break",
+                                       "text":  "Refuel at the food court: memes shortlist announced over lunch.",
+                                       "tag":  "Break"
+                                   },
+                                   {
+                                       "time":  "02:00 PM",
+                                       "title":  "Finals \u0026 Live Load Tests",
+                                       "text":  "Jury defences, Archibuild load tests, Meme finale and Connection buzzer blitz.",
+                                       "tag":  "Finals"
+                                   },
+                                   {
+                                       "time":  "04:30 PM",
+                                       "title":  "Valedictory \u0026 Prize Distribution",
+                                       "text":  "Results, certificates, the Emerging Engineer crown and the closing blaze.",
+                                       "tag":  "Ceremony"
+                                   }
+                               ]
+                 },
+    "guidelines":  {
+                       "eyebrow":  "Rules",
+                       "title":  "Rules at a Glance",
+                       "items":  [
+                                     "Participants must carry a valid college ID card.",
+                                     "Registration is mandatory. A one-time registration is sufficient to participate in all events.",
+                                     "Event-specific rules will be explained before commencement.",
+                                     "Any form of malpractice will lead to disqualification.",
+                                     "The decision of the judges will be final."
+                                 ]
+                   },
+    "registration":  {
+                         "eyebrow":  "Registration",
+                         "title":  "Register Now",
+                         "subtitle":  "A one-time registration is sufficient to participate in all eleven events. Complete the form below to confirm your registration.",
+                         "steps":  [
+                                       {
+                                           "title":  "Fill the registration form",
+                                           "text":  "Enter your details once in the official form below to register for TechnoBlaze\u002727."
+                                       },
+                                       {
+                                           "title":  "Pay inside the form",
+                                           "text":  "Keep your UPI transaction ID or payment screenshot ready to upload inside the form."
+                                       },
+                                       {
+                                           "title":  "Receive confirmation",
+                                           "text":  "Our team verifies your payment and confirms your all-access registration before the symposium."
+                                       }
+                                   ],
+                         "googleForm":  {
+                                            "url":  "https://forms.gle/mp9fkVc8qKVUeJ2AA",
+                                            "embedUrl":  "",
+                                            "eventPrefillEntry":  "",
+                                            "height":  980,
+                                            "panelTitle":  "Official Registration Form",
+                                            "selectLabel":  "",
+                                            "openNewTab":  "Open Registration Form",
+                                            "fallbackTitle":  "Complete Your One-Time Registration",
+                                            "fallbackText":  "This Google Form requires sign-in (for verification / upload), so it opens directly in a new tab for a smooth experience.",
+                                            "loadingText":  "Loading the registration form…"
+                                        },
+                         "verifyNote":  "A one-time registration covers all events. Spot registration will be available during the event.",
+                         "feeNote":  "Food will be provided for all the TechnoBlaze2K27 participants."
+                     },
+    "contact":  {
+                    "eyebrow":  "Contact",
+                    "title":  "Talk to the Crew",
+                    "subtitle":  "Questions about events, registrations, or payments? Reach out to our faculty or student coordinators.",
+                    "facultyTitle":  "Faculty Coordinators",
+                    "faculty":  [
+                                    {
+                                        "role":  "Faculty Coordinator",
+                                        "name":  "Dr. P. Senthamilselvi"
+                                    },
+                                    {
+                                        "role":  "Faculty Coordinator",
+                                        "name":  "Prof. M. Gayathridevi"
+                                    },
+                                    {
+                                        "role":  "Faculty Coordinator",
+                                        "name":  "Prof. S. Rathanavel"
+                                    }
+                                ],
+                    "studentsTitle":  "Student Coordinators",
+                    "people":  [
+                                   {
+                                       "role":  "Student Coordinator",
+                                       "name":  "Vishweshwaran H",
+                                       "phone":  "+91 93456 34803"
+                                   },
+                                   {
+                                       "role":  "Student Coordinator",
+                                       "name":  "Sachin V",
+                                       "phone":  "+91 88075 15104"
+                                   },
+                                   {
+                                       "role":  "Student Coordinator",
+                                       "name":  "Kavin K",
+                                       "phone":  "+91 81487 66857"
+                                   },
+                                   {
+                                       "role":  "Student Coordinator",
+                                       "name":  "Vithvan R",
+                                       "phone":  "+91 90808 54916"
+                                   },
+                                   {
+                                       "role":  "Student Coordinator",
+                                       "name":  "Rajapandy S",
+                                       "phone":  "+91 97878 73199"
+                                   }
+                               ],
+                    "email":  "technoblaze2k27@gmail.com",
+                    "instagram":  "https://instagram.com/technoblaze27",
+                    "instagramLabel":  "@technoblaze27",
+                    "address":  "Society of Civil Engineering · Department of Civil Engineering · Government College of Engineering, Salem"
+                },
+    "location":  {
+                     "eyebrow":  "Location",
+                     "title":  "Find the Campus",
+                     "subtitle":  "Government College of Engineering, Salem sits right along NH-44 at Karuppur, easily accessible from Salem Junction and the New Bus Stand.",
+                     "college":  "Government College of Engineering, Salem",
+                     "address":  "Department of Civil Engineering, NH-44, Karuppur, Salem, Tamil Nadu 636011",
+                     "coordinates":  "11.7128° N, 78.0882° E",
+                     "mapsUrl":  "https://maps.app.goo.gl/3aDWdteFuhXhYoeYA?g_st=aw",
+                     "embedUrl":  "https://www.google.com/maps?q=11.712757,78.088208\u0026z=15\u0026output=embed",
+                     "ctaLabel":  "Open in Google Maps"
+                 },
+    "footer":  {
+                   "blurb":  "The National Level Technical Symposium of the Society of Civil Engineering, GCE Salem. Eleven arenas across 4 \u0026 5 February 2027.",
+                   "exploreTitle":  "Explore",
+                   "technicalTitle":  "Technical",
+                   "nonTechnicalTitle":  "Non-Technical",
+                   "contactTitle":  "Reach Us",
+                   "credit":  "Crafted by",
+                   "creditName":  "k1chuu",
+                   "creditUrl":  "https://k1chuu.github.io",
+                   "copyright":  "© 2027 Society of Civil Engineering · TechnoBlaze \u002727. All rights reserved."
+               },
+    "labels":  {
+                   "teamSize":  "Team Size",
+                   "fee":  "Entry Fee",
+                   "duration":  "Duration",
+                   "time":  "Time",
+                   "venue":  "Venue",
+                   "status":  "Status",
+                   "open":  "Open",
+                   "closed":  "Closed",
+                   "comingSoon":  "Coming Soon",
+                   "perTeam":  "per team",
+                   "free":  "Free",
+                   "viewDetails":  "View Details",
+                   "register":  "Register Now",
+                   "registerFor":  "Register Now",
+                   "eventPass":  "Registration",
+                   "eventPassNote":  "One-time registration covers all events",
+                   "backToEvents":  "All Events",
+                   "home":  "Home",
+                   "events":  "Events",
+                   "aboutEvent":  "About this Event",
+                   "format":  "Format \u0026 Rounds",
+                   "rules":  "Rules \u0026 Regulations",
+                   "coordinators":  "Event Coordinators",
+                   "call":  "Call",
+                   "moreIn":  "More in this track",
+                   "prevEvent":  "Previous",
+                   "nextEvent":  "Next",
+                   "copyLink":  "Copy link",
+                   "linkCopied":  "Link copied to clipboard",
+                   "notFoundTitle":  "Event not found",
+                   "notFoundText":  "This arena doesn\u0027t exist on the blueprint. Head back to the events hub to find your challenge.",
+                   "configErrorTitle":  "Couldn\u0027t load the site config",
+                   "configErrorText":  "config.json failed to load. If you opened the file directly, serve the folder over HTTP instead (see README).",
+                   "skipLink":  "Skip to content",
+                   "backToTop":  "Back to top",
+                   "menu":  "Menu",
+                   "close":  "Close",
+                   "introSkip":  "Skip intro"
+               }
+}

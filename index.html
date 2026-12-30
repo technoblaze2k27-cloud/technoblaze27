@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>TechnoBlaze '27 · Society of Civil Engineering · Event Registration</title>
+  <meta name="description" content="TechnoBlaze '27, the flagship symposium of the Society of Civil Engineering. 11 technical &amp; non-technical events: CADathon, Surveyor, Archibuild, Paper Presentation and more. Register now.">
+  <meta name="theme-color" content="#101113">
+  <meta property="og:title" content="TechnoBlaze '27 · Society of Civil Engineering">
+  <meta property="og:description" content="Eleven arenas. One blaze. Register for the flagship civil engineering symposium: technical &amp; non-technical tracks.">
+  <meta property="og:image" content="logo.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    try {
+      var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+      var navType = nav ? nav.type : '';
+      var skip = sessionStorage.getItem('tb27-skip-intro') === '1';
+      sessionStorage.removeItem('tb27-skip-intro');
+      if (navType !== 'reload' && (skip || navType === 'back_forward')) {
+        document.documentElement.classList.add('skip-intro');
+      }
+    } catch (e) {}
+  </script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#page-root">Skip to content</a>
+
+  <!-- Cinematic 2-act preloader: Civil engineering skyline blueprint + wordmark, then 3D logo reveal -->
+  <div class="preloader" id="preloader" aria-label="Loading TechnoBlaze '27" role="status" aria-live="polite">
+    <div class="preloader-bg" aria-hidden="true"></div>
+    <div class="preloader-blueprint-grid" aria-hidden="true"></div>
+
+    <!-- Civil engineering rising skyline & tower crane blueprint -->
+    <div class="intro-skyline-wrap" aria-hidden="true">
+      <svg class="intro-skyline intro-skyline-desktop" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMax meet" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="bld-fill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#e08238" stop-opacity="0.22"/>
+            <stop offset="55%" stop-color="#1c1918" stop-opacity="0.72"/>
+            <stop offset="100%" stop-color="#09090b" stop-opacity="0.96"/>
+          </linearGradient>
+          <linearGradient id="bld-fill-hero" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ffaa55" stop-opacity="0.32"/>
+            <stop offset="45%" stop-color="#e08238" stop-opacity="0.14"/>
+            <stop offset="100%" stop-color="#0b0b0e" stop-opacity="0.96"/>
+          </linearGradient>
+          <linearGradient id="stroke-ember" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0%" stop-color="#e08238" stop-opacity="0.45"/>
+            <stop offset="70%" stop-color="#f2a25c" stop-opacity="0.88"/>
+            <stop offset="100%" stop-color="#ffe09e" stop-opacity="1"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Faint CAD elevation datum lines -->
+        <g class="cad-guides">
+          <line pathLength="1" x1="0" y1="82" x2="1200" y2="82" stroke="rgba(243,239,232,0.08)" stroke-dasharray="4 6"/>
+          <line pathLength="1" x1="0" y1="152" x2="1200" y2="152" stroke="rgba(243,239,232,0.07)" stroke-dasharray="4 6"/>
+          <line pathLength="1" x1="0" y1="222" x2="1200" y2="222" stroke="rgba(243,239,232,0.07)" stroke-dasharray="4 6"/>
+          <text class="cad-label" x="28" y="77">EL +120M</text>
+          <text class="cad-label" x="28" y="147">EL +80M</text>
+          <text class="cad-label" x="28" y="217">EL +40M</text>
+          <text class="cad-label" x="1116" y="77">SEC A-A</text>
+          <text class="cad-label" x="1116" y="147">GRID 04</text>
+          <text class="cad-label" x="1116" y="217">DATUM 0</text>
+        </g>
+
+        <!-- Deep foundation piles below datum -->
+        <g class="bld-group bld-foundation" style="--delay:0s">
+          <line pathLength="1" x1="0" y1="292" x2="1200" y2="292" stroke="url(#stroke-ember)" stroke-width="1.5"/>
+          <path pathLength="1" d="M80 292v18 M120 292v18 M182 292v22 M270 292v18 M375 292v22 M475 292v18 M540 292v22 M600 292v26 M660 292v22 M725 292v18 M830 292v22 M990 292v18 M1040 292v18 M1115 292v14" stroke="rgba(224,130,56,0.45)" stroke-width="1"/>
+          <line pathLength="1" x1="0" y1="308" x2="1200" y2="308" stroke="rgba(243,239,232,0.08)" stroke-dasharray="2 8"/>
+        </g>
+
+        <!-- Far left: Steel-framed structure with X-bracing -->
+        <g class="bld-group" style="--delay:0.12s">
+          <rect class="bld-solid" x="48" y="182" width="88" height="110" fill="url(#bld-fill)"/>
+          <path class="bld-draw" pathLength="1" d="M48 292V182h88v110" stroke="url(#stroke-ember)" stroke-width="1.3"/>
+          <path class="bld-draw" pathLength="1" d="M48 210h88 M48 238h88 M48 266h88 M77 182v110 M106 182v110" stroke="rgba(243,239,232,0.28)" stroke-width="0.9"/>
+          <path class="bld-draw" pathLength="1" d="M48 210l29 28 M77 210l-29 28 M106 238l30 28 M136 238l-30 28" stroke="rgba(224,130,56,0.52)" stroke-width="0.9"/>
+          <rect class="bld-win" x="56" y="191" width="12" height="8"/>
+          <rect class="bld-win" x="85" y="219" width="12" height="8"/>
+          <rect class="bld-win" x="114" y="191" width="12" height="8"/>
+        </g>
+
+        <!-- Tower Crane (iconic civil engineering silhouette) -->
+        <g class="bld-group bld-crane" style="--delay:0.24s">
+          <path class="bld-draw" pathLength="1" d="M174 292V78 M190 292V78 M174 264l16-24 M190 264l-16-24 M174 216l16-24 M190 216l-16-24 M174 168l16-24 M190 168l-16-24 M174 120l16-24 M190 120l-16-24" stroke="url(#stroke-ember)" stroke-width="1.15"/>
+          <path class="bld-draw" pathLength="1" d="M170 78h24 M170 78l12-30 12 30" stroke="#ffe09e" stroke-width="1.2"/>
+          <path class="bld-draw" pathLength="1" d="M114 78h214 M114 86h214 M126 78l12 8 M150 78l12 8 M204 78l12 8 M228 78l12 8 M252 78l12 8 M276 78l12 8 M300 78l12 8" stroke="url(#stroke-ember)" stroke-width="1.15"/>
+          <path class="bld-draw" pathLength="1" d="M182 48l-56 30 M182 48l118 30" stroke="rgba(255,224,158,0.68)" stroke-width="0.9"/>
+          <rect class="bld-solid" x="122" y="86" width="22" height="11" fill="rgba(224,130,56,0.5)"/>
+          <g class="crane-hoist">
+            <line x1="286" y1="86" x2="286" y2="146" stroke="rgba(255,224,158,0.85)" stroke-width="1"/>
+            <rect x="280" y="146" width="12" height="6" fill="rgba(224,130,56,0.85)"/>
+            <rect x="274" y="155" width="24" height="5" fill="none" stroke="rgba(255,224,158,0.65)" stroke-width="0.9"/>
+          </g>
+          <circle class="spire-beacon" cx="182" cy="46" r="2.5"/>
+        </g>
+
+        <!-- Mid-left stepped office tower -->
+        <g class="bld-group" style="--delay:0.2s">
+          <path class="bld-solid" d="M236 292V148h24v-24h36v168Z" fill="url(#bld-fill)"/>
+          <path class="bld-draw" pathLength="1" d="M236 292V148h24v-24h36v168" stroke="rgba(243,239,232,0.52)" stroke-width="1.2"/>
+          <path class="bld-draw" pathLength="1" d="M248 168h48 M248 192h48 M248 216h48 M248 240h48 M248 264h48" stroke="rgba(243,239,232,0.18)" stroke-width="0.8"/>
+          <rect class="bld-win" x="266" y="138" width="9" height="7"/>
+          <rect class="bld-win" x="252" y="176" width="10" height="7"/>
+          <rect class="bld-win" x="276" y="200" width="10" height="7"/>
+          <rect class="bld-win" x="252" y="224" width="10" height="7"/>
+        </g>
+
+        <!-- Cable-stayed bridge pylon & tension fan -->
+        <g class="bld-group" style="--delay:0.3s">
+          <path class="bld-draw" pathLength="1" d="M358 292l15-198 15 198" stroke="url(#stroke-ember)" stroke-width="1.5"/>
+          <path class="bld-draw" pathLength="1" d="M364 176h18 M360 226h26 M308 240h132" stroke="rgba(243,239,232,0.72)" stroke-width="1.4"/>
+          <path class="bld-draw" pathLength="1" d="M373 108l-56 132 M373 122l-40 118 M373 138l-24 102 M373 108l56 132 M373 122l40 118 M373 138l24 102" stroke="rgba(224,130,56,0.58)" stroke-width="0.85"/>
+          <path class="bld-draw" pathLength="1" d="M318 240v52 M428 240v52" stroke="rgba(243,239,232,0.3)" stroke-width="1"/>
+        </g>
+
+        <!-- Left flanking slender tower -->
+        <g class="bld-group" style="--delay:0.18s">
+          <rect class="bld-solid" x="452" y="142" width="60" height="150" fill="url(#bld-fill)"/>
+          <path class="bld-draw" pathLength="1" d="M452 292V142h60v150" stroke="rgba(243,239,232,0.48)" stroke-width="1.15"/>
+          <path class="bld-draw" pathLength="1" d="M467 142v150 M482 142v150 M497 142v150 M452 172h60 M452 202h60 M452 232h60 M452 262h60" stroke="rgba(243,239,232,0.16)" stroke-width="0.75"/>
+          <rect class="bld-win" x="457" y="154" width="6" height="9"/>
+          <rect class="bld-win" x="487" y="182" width="6" height="9"/>
+          <rect class="bld-win" x="472" y="212" width="6" height="9"/>
+          <rect class="bld-win" x="457" y="242" width="6" height="9"/>
+        </g>
+
+        <!-- HERO CENTER: Stepped Supertall Skyscraper with Diagrid & Spire -->
+        <g class="bld-group bld-hero" style="--delay:0.06s">
+          <path class="bld-solid" d="M500 292v-54h28V128h28V82h22V56h44v26h22v46h28v110h28v54Z" fill="url(#bld-fill-hero)"/>
+          <path class="bld-draw" pathLength="1" d="M500 292v-54h28V128h28V82h22V56h44v26h22v46h28v110h28v54" stroke="url(#stroke-ember)" stroke-width="1.7"/>
+          <line class="bld-draw" pathLength="1" x1="600" y1="56" x2="600" y2="16" stroke="#ffe09e" stroke-width="1.4"/>
+          <circle class="spire-beacon" cx="600" cy="16" r="3"/>
+          <!-- Structural mullions & floors -->
+          <path class="bld-draw" pathLength="1" d="M552 128v164 M576 82v210 M600 82v210 M624 82v210 M648 128v164" stroke="rgba(243,239,232,0.22)" stroke-width="0.85"/>
+          <path class="bld-draw" pathLength="1" d="M556 106h88 M528 156h144 M528 184h144 M528 212h144 M500 238h200 M500 264h200" stroke="rgba(243,239,232,0.24)" stroke-width="0.85"/>
+          <!-- Structural X-bracing -->
+          <path class="bld-draw" pathLength="1" d="M556 128l44 56 M600 128l-44 56 M600 128l44 56 M644 128l-44 56 M556 184l44 54 M600 184l-44 54 M600 184l44 54 M644 184l-44 54" stroke="rgba(224,130,56,0.44)" stroke-width="0.85"/>
+          <!-- Ember lit windows -->
+          <rect class="bld-win" x="582" y="64" width="12" height="10"/>
+          <rect class="bld-win" x="606" y="64" width="12" height="10"/>
+          <rect class="bld-win" x="562" y="138" width="9" height="10"/>
+          <rect class="bld-win" x="630" y="138" width="9" height="10"/>
+          <rect class="bld-win" x="583" y="166" width="10" height="10"/>
+          <rect class="bld-win" x="608" y="194" width="10" height="10"/>
+          <rect class="bld-win" x="536" y="218" width="10" height="10"/>
+          <rect class="bld-win" x="655" y="218" width="10" height="10"/>
+        </g>
+
+        <!-- Right flanking slender tower -->
+        <g class="bld-group" style="--delay:0.22s">
+          <rect class="bld-solid" x="688" y="156" width="58" height="136" fill="url(#bld-fill)"/>
+          <path class="bld-draw" pathLength="1" d="M688 292V156h58v136" stroke="rgba(243,239,232,0.48)" stroke-width="1.15"/>
+          <path class="bld-draw" pathLength="1" d="M703 156v136 M718 156v136 M733 156v136 M688 184h58 M688 212h58 M688 240h58 M688 268h58" stroke="rgba(243,239,232,0.16)" stroke-width="0.75"/>
+          <rect class="bld-win" x="708" y="166" width="6" height="9"/>
+          <rect class="bld-win" x="693" y="194" width="6" height="9"/>
+          <rect class="bld-win" x="723" y="222" width="6" height="9"/>
+        </g>
+
+        <!-- Mid-right Diagrid skyscraper -->
+        <g class="bld-group" style="--delay:0.28s">
+          <path class="bld-solid" d="M776 292V118l48-18 48 18v174Z" fill="url(#bld-fill)"/>
+          <path class="bld-draw" pathLength="1" d="M776 292V118l48-18 48 18v174" stroke="url(#stroke-ember)" stroke-width="1.4"/>
+          <path class="bld-draw" pathLength="1" d="M776 118l48 34 48-34 M776 152l48 34 48-34 M776 186l48 34 48-34 M776 220l48 34 48-34 M776 254l48 34 48-34 M824 100l-48 52 M824 100l48 52 M824 152l-48 34 M824 152l48 34 M824 186l-48 34 M824 186l48 34 M824 220l-48 34 M824 220l48 34" stroke="rgba(224,130,56,0.52)" stroke-width="0.85"/>
+          <rect class="bld-win" x="819" y="124" width="10" height="8"/>
+          <rect class="bld-win" x="795" y="172" width="9" height="8"/>
+          <rect class="bld-win" x="844" y="206" width="9" height="8"/>
+          <rect class="bld-win" x="819" y="240" width="10" height="8"/>
+        </g>
+
+        <!-- Compact mid block -->
+        <g class="bld-group" style="--delay:0.34s">
+          <rect class="bld-solid" x="896" y="182" width="52" height="110" fill="url(#bld-fill)"/>
+          <path class="bld-draw" pathLength="1" d="M896 292V182h52v110" stroke="rgba(243,239,232,0.45)" stroke-width="1.15"/>
+          <path class="bld-draw" pathLength="1" d="M896 208h52 M896 234h52 M896 260h52" stroke="rgba(243,239,232,0.18)" stroke-width="0.8"/>
+        </g>
+
+        <!-- Right modern louvered high-rise -->
+        <g class="bld-group" style="--delay:0.2s">
+          <path class="bld-solid" d="M970 292V132h74v-18h20v178Z" fill="url(#bld-fill)"/>
+          <path class="bld-draw" pathLength="1" d="M970 292V132h74v-18h20v178" stroke="url(#stroke-ember)" stroke-width="1.35"/>
+          <path class="bld-draw" pathLength="1" d="M970 154h94 M970 176h94 M970 198h94 M970 220h94 M970 242h94 M970 264h94 M1002 132v160 M1034 132v160" stroke="rgba(243,239,232,0.22)" stroke-width="0.8"/>
+          <rect class="bld-win" x="978" y="139" width="14" height="8"/>
+          <rect class="bld-win" x="1010" y="183" width="14" height="8"/>
+          <rect class="bld-win" x="978" y="227" width="14" height="8"/>
+        </g>
+
+        <!-- Far right: Industrial truss / sawtooth civil hall -->
+        <g class="bld-group" style="--delay:0.36s">
+          <path class="bld-solid" d="M1082 292v-54l26-18v18l26-18v18l26-18v72Z" fill="url(#bld-fill)"/>
+          <path class="bld-draw" pathLength="1" d="M1082 292v-54l26-18v18l26-18v18l26-18v72" stroke="rgba(243,239,232,0.52)" stroke-width="1.15"/>
+          <path class="bld-draw" pathLength="1" d="M1108 238v54 M1134 238v54 M1082 262h78" stroke="rgba(224,130,56,0.42)" stroke-width="0.8"/>
+        </g>
+      </svg>
+
+      <!-- Mobile-proportioned skyline so every building renders big & edge-to-edge on phones -->
+      <svg class="intro-skyline intro-skyline-mobile" viewBox="0 0 420 260" preserveAspectRatio="xMidYMax meet" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="bld-fill-m" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#e08238" stop-opacity="0.26"/>
+            <stop offset="55%" stop-color="#1c1918" stop-opacity="0.76"/>
+            <stop offset="100%" stop-color="#09090b" stop-opacity="0.96"/>
+          </linearGradient>
+          <linearGradient id="bld-fill-hero-m" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ffaa55" stop-opacity="0.36"/>
+            <stop offset="45%" stop-color="#e08238" stop-opacity="0.16"/>
+            <stop offset="100%" stop-color="#0b0b0e" stop-opacity="0.96"/>
+          </linearGradient>
+          <linearGradient id="stroke-ember-m" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0%" stop-color="#e08238" stop-opacity="0.5"/>
+            <stop offset="70%" stop-color="#f2a25c" stop-opacity="0.92"/>
+            <stop offset="100%" stop-color="#ffe09e" stop-opacity="1"/>
+          </linearGradient>
+        </defs>
+
+        <!-- CAD elevation guides -->
+        <g class="cad-guides">
+          <line pathLength="1" x1="0" y1="62" x2="420" y2="62" stroke="rgba(243,239,232,0.09)" stroke-dasharray="3 5"/>
+          <line pathLength="1" x1="0" y1="122" x2="420" y2="122" stroke="rgba(243,239,232,0.08)" stroke-dasharray="3 5"/>
+          <line pathLength="1" x1="0" y1="182" x2="420" y2="182" stroke="rgba(243,239,232,0.08)" stroke-dasharray="3 5"/>
+          <text class="cad-label cad-label-m" x="10" y="57">EL +120M</text>
+          <text class="cad-label cad-label-m" x="10" y="117">EL +80M</text>
+          <text class="cad-label cad-label-m" x="364" y="57">SEC A-A</text>
+          <text class="cad-label cad-label-m" x="364" y="117">GRID 04</text>
+        </g>
+
+        <!-- Foundation datum & piles -->
+        <g class="bld-group bld-foundation" style="--delay:0s">
+          <line pathLength="1" x1="0" y1="238" x2="420" y2="238" stroke="url(#stroke-ember-m)" stroke-width="1.5"/>
+          <path pathLength="1" d="M26 238v16 M50 238v18 M124 238v16 M174 238v18 M210 238v20 M246 238v18 M308 238v18 M362 238v16 M392 238v14" stroke="rgba(224,130,56,0.5)" stroke-width="1"/>
+          <line pathLength="1" x1="0" y1="252" x2="420" y2="252" stroke="rgba(243,239,232,0.08)" stroke-dasharray="2 6"/>
+        </g>
+
+        <!-- Left Tower Crane -->
+        <g class="bld-group bld-crane" style="--delay:0.18s">
+          <path class="bld-draw" pathLength="1" d="M44 238V62 M56 238V62 M44 214l12-20 M56 214l-12-20 M44 174l12-20 M56 174l-12-20 M44 134l12-20 M56 134l-12-20 M44 94l12-20 M56 94l-12-20" stroke="url(#stroke-ember-m)" stroke-width="1.15"/>
+          <path class="bld-draw" pathLength="1" d="M40 62h20 M40 62l10-26 10 26" stroke="#ffe09e" stroke-width="1.2"/>
+          <path class="bld-draw" pathLength="1" d="M12 62h112 M12 69h112 M22 62l9 7 M66 62l9 7 M86 62l9 7 M106 62l9 7" stroke="url(#stroke-ember-m)" stroke-width="1.15"/>
+          <path class="bld-draw" pathLength="1" d="M50 36l-32 26 M50 36l66 26" stroke="rgba(255,224,158,0.7)" stroke-width="0.9"/>
+          <rect class="bld-solid" x="18" y="69" width="16" height="9" fill="rgba(224,130,56,0.55)"/>
+          <g class="crane-hoist crane-hoist-mobile">
+            <line x1="100" y1="69" x2="100" y2="118" stroke="rgba(255,224,158,0.88)" stroke-width="1"/>
+            <rect x="95" y="118" width="10" height="5" fill="rgba(224,130,56,0.9)"/>
+            <rect x="90" y="125" width="20" height="5" fill="none" stroke="rgba(255,224,158,0.7)" stroke-width="0.9"/>
+          </g>
+          <circle class="spire-beacon" cx="50" cy="34" r="2.6"/>
+        </g>
+
+        <!-- Low steel-framed building under crane -->
+        <g class="bld-group" style="--delay:0.12s">
+          <rect class="bld-solid" x="14" y="160" width="56" height="78" fill="url(#bld-fill-m)"/>
+          <path class="bld-draw" pathLength="1" d="M14 238V160h56v78" stroke="rgba(243,239,232,0.52)" stroke-width="1.15"/>
+          <path class="bld-draw" pathLength="1" d="M14 186h56 M14 212h56 M42 160v78 M14 186l28 26 M42 186l-28 26" stroke="rgba(224,130,56,0.48)" stroke-width="0.85"/>
+          <rect class="bld-win" x="21" y="169" width="10" height="7"/>
+          <rect class="bld-win" x="49" y="195" width="10" height="7"/>
+        </g>
+
+        <!-- Cable-stayed bridge pylon -->
+        <g class="bld-group" style="--delay:0.26s">
+          <path class="bld-draw" pathLength="1" d="M108 238l11-142 11 142" stroke="url(#stroke-ember-m)" stroke-width="1.4"/>
+          <path class="bld-draw" pathLength="1" d="M112 152h14 M110 186h18 M74 198h82" stroke="rgba(243,239,232,0.76)" stroke-width="1.35"/>
+          <path class="bld-draw" pathLength="1" d="M119 108l-40 90 M119 124l-26 74 M119 140l-14 58 M119 108l34 90 M119 124l22 74" stroke="rgba(224,130,56,0.6)" stroke-width="0.85"/>
+        </g>
+
+        <!-- HERO CENTER: Stepped Supertall Skyscraper -->
+        <g class="bld-group bld-hero" style="--delay:0.06s">
+          <path class="bld-solid" d="M148 238v-42h18V98h20V60h14V42h20v18h14v38h20v98h18v42Z" fill="url(#bld-fill-hero-m)"/>
+          <path class="bld-draw" pathLength="1" d="M148 238v-42h18V98h20V60h14V42h20v18h14v38h20v98h18v42" stroke="url(#stroke-ember-m)" stroke-width="1.65"/>
+          <line class="bld-draw" pathLength="1" x1="210" y1="42" x2="210" y2="12" stroke="#ffe09e" stroke-width="1.4"/>
+          <circle class="spire-beacon" cx="210" cy="12" r="3"/>
+          <!-- Structural grid & X-bracing -->
+          <path class="bld-draw" pathLength="1" d="M186 98v140 M210 60v178 M234 98v140 M186 78h48 M166 124h88 M166 150h88 M166 176h88 M148 196h124 M148 218h124" stroke="rgba(243,239,232,0.24)" stroke-width="0.85"/>
+          <path class="bld-draw" pathLength="1" d="M186 98l24 52 M210 98l-24 52 M210 98l24 52 M234 98l-24 52 M186 150l24 46 M210 150l-24 46 M210 150l24 46 M234 150l-24 46" stroke="rgba(224,130,56,0.48)" stroke-width="0.85"/>
+          <!-- Lit ember windows -->
+          <rect class="bld-win" x="197" y="48" width="9" height="8"/>
+          <rect class="bld-win" x="214" y="48" width="9" height="8"/>
+          <rect class="bld-win" x="191" y="106" width="8" height="9"/>
+          <rect class="bld-win" x="221" y="106" width="8" height="9"/>
+          <rect class="bld-win" x="172" y="132" width="8" height="9"/>
+          <rect class="bld-win" x="240" y="132" width="8" height="9"/>
+          <rect class="bld-win" x="196" y="158" width="9" height="9"/>
+          <rect class="bld-win" x="215" y="182" width="9" height="9"/>
+          <rect class="bld-win" x="158" y="203" width="9" height="8"/>
+          <rect class="bld-win" x="252" y="203" width="9" height="8"/>
+        </g>
+
+        <!-- Mid-right Diagrid Skyscraper -->
+        <g class="bld-group" style="--delay:0.22s">
+          <path class="bld-solid" d="M278 238V90l30-14 30 14v148Z" fill="url(#bld-fill-m)"/>
+          <path class="bld-draw" pathLength="1" d="M278 238V90l30-14 30 14v148" stroke="url(#stroke-ember-m)" stroke-width="1.4"/>
+          <path class="bld-draw" pathLength="1" d="M278 90l30 28 30-28 M278 118l30 30 30-30 M278 148l30 30 30-30 M278 178l30 30 30-30 M278 208l30 30 30-30 M308 76l-30 42 M308 76l30 42 M308 118l-30 30 M308 118l30 30 M308 148l-30 30 M308 148l30 30 M308 178l-30 30 M308 178l30 30" stroke="rgba(224,130,56,0.52)" stroke-width="0.85"/>
+          <rect class="bld-win" x="303" y="96" width="10" height="8"/>
+          <rect class="bld-win" x="288" y="138" width="9" height="8"/>
+          <rect class="bld-win" x="319" y="168" width="9" height="8"/>
+          <rect class="bld-win" x="303" y="198" width="10" height="8"/>
+        </g>
+
+        <!-- Far right louvered high-rise -->
+        <g class="bld-group" style="--delay:0.3s">
+          <path class="bld-solid" d="M346 238V114h46V98h14v140Z" fill="url(#bld-fill-m)"/>
+          <path class="bld-draw" pathLength="1" d="M346 238V114h46V98h14v140" stroke="rgba(243,239,232,0.58)" stroke-width="1.25"/>
+          <path class="bld-draw" pathLength="1" d="M346 134h60 M346 154h60 M346 174h60 M346 194h60 M346 214h60 M372 114v124" stroke="rgba(243,239,232,0.22)" stroke-width="0.8"/>
+          <rect class="bld-win" x="353" y="121" width="12" height="8"/>
+          <rect class="bld-win" x="378" y="161" width="12" height="8"/>
+          <rect class="bld-win" x="353" y="201" width="12" height="8"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Act 1: Typing wordmark intro -->
+    <div class="intro-wordmark" id="intro-wordmark" aria-hidden="true">
+      <span class="intro-beam"></span>
+      <span class="intro-kicker">SOCIETY OF CIVIL ENGINEERING · GCE SALEM</span>
+      <span class="intro-type-row">
+        <span class="intro-text" id="intro-typed"></span>
+        <span class="intro-caret" id="intro-caret"></span>
+      </span>
+    </div>
+
+    <!-- Act 2: Logo 3D coin spin -->
+    <div class="intro-logo-stage" id="intro-logo-stage">
+      <div class="burn-aura" aria-hidden="true"></div>
+      <img class="preloader-logo" src="logo.png" alt="TechnoBlaze '27" width="184" height="184" decoding="async" fetchpriority="high">
+    </div>
+  </div>
+
+  <!-- Full-page ambient fire backdrop (GPU-light, no blur filters) -->
+  <div class="page-fire-bg" aria-hidden="true">
+    <div class="hero-fire-glow"></div>
+    <canvas class="hero-fire-canvas" id="fire-canvas"></canvas>
+    <div class="hero-grid-bg"></div>
+    <div class="hero-scrim"></div>
+  </div>
+
+  <header class="header" id="header"></header>
+  <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Navigation menu" aria-hidden="true"></div>
+
+  <main id="page-root" tabindex="-1">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-centered">
+        <div class="hero-badge hero-item" style="--i:0" id="hero-badge"></div>
+        <h1 class="hero-title hero-item" style="--i:1" id="hero-title"></h1>
+        <p class="hero-tagline hero-item" style="--i:2" id="hero-tagline"></p>
+        <p class="hero-sub hero-item" style="--i:3" id="hero-sub"></p>
+        <div class="hero-meta hero-item" style="--i:4" id="hero-meta"></div>
+        <div class="hero-status hero-item" style="--i:5" id="hero-status"></div>
+        <div class="hero-ctas hero-item" style="--i:6" id="hero-ctas"></div>
+      </div>
+
+      <div class="hero-bottom container hero-item" style="--i:7">
+        <a class="scroll-hint" id="scroll-hint" href="#about"></a>
+      </div>
+    </section>
+
+    <!-- STATS LEDGER -->
+    <section class="stats-band" aria-label="Symposium overview">
+      <div class="container">
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-lead">
+            <div class="section-head reveal" id="about-head"></div>
+            <div class="about-copy reveal" id="about-copy" style="--d:.06s"></div>
+            <div class="about-notes reveal" id="about-notes" style="--d:.1s"></div>
+          </div>
+          <div class="highlights" id="about-highlights"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS HUB -->
+    <section class="section section-alt" id="events">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <div class="section-head" id="events-head"></div>
+        </div>
+        <div class="events-toolbar reveal" style="--d:.04s">
+          <div class="chips" id="event-chips" role="group" aria-label="Filter events by track"></div>
+          <div class="search-wrap">
+            <span class="search-icon" id="search-icon" aria-hidden="true"></span>
+            <input class="search-input" id="event-search" type="search" autocomplete="off" spellcheck="false">
+          </div>
+        </div>
+        <p class="sr-only" id="events-count" aria-live="polite"></p>
+        <div class="events-grid" id="events-grid"></div>
+      </div>
+    </section>
+
+    <!-- RULES AT A GLANCE -->
+    <section class="section" id="rules">
+      <div class="container">
+        <div class="rules-wrap">
+          <div class="section-head reveal" id="rules-head"></div>
+          <div class="guidelines-panel panel reveal" id="guidelines" style="--d:.06s" aria-label="Rules at a glance"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGISTRATION -->
+    <section class="section section-alt" id="register">
+      <div class="container">
+        <div class="section-head register-head reveal" id="register-head"></div>
+        <div class="steps" id="reg-steps"></div>
+        <div class="verify-note reveal" id="verify-note"></div>
+        <div class="form-panel panel reveal" id="form-panel" style="--d:.05s"></div>
+        <p class="fee-note" id="fee-note"></p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal" id="contact-head"></div>
+        <div class="contact-grid" id="contact-grid"></div>
+      </div>
+    </section>
+
+    <!-- LOCATION MAP -->
+    <section class="section section-alt" id="location">
+      <div class="container">
+        <div class="section-head reveal" id="location-head"></div>
+        <div class="location-grid" id="location-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="to-top" id="to-top" type="button"></button>
+
+  <noscript>
+    <div class="noscript-wall">
+      <div>
+        <h1>TechnoBlaze '27</h1>
+        <p>This site loads its event schedule and registration details from <code>config.json</code>. Please enable JavaScript and reload.</p>
+      </div>
+    </div>
+  </noscript>
+</body>
+</html>
